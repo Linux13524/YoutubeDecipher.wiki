@@ -6,4 +6,4 @@ There are several steps needed to obtain a list of primitive functions (see: [Su
 5. [Load Subfunction Definition](https://github.com/Linux13524/Youtube-Decipher/wiki/5.-Load-Subfunction-Definition)
 6. [Extract Subfunction Names](https://github.com/Linux13524/Youtube-Decipher/wiki/6.-Extract-Subfunction-Names)
 7. [Extract Decipher](https://github.com/Linux13524/Youtube-Decipher/wiki/7.-Extract-Decipher)
-8. [Extract Decipher](https://github.com/Linux13524/Youtube-Decipher/wiki/7.-Apply-Decipher)
+8. [Apply Decipher](https://github.com/Linux13524/Youtube-Decipher/wiki/8.-Apply-Decipher)
