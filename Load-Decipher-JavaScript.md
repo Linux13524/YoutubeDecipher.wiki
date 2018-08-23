@@ -1,4 +1,3 @@
-# Load Decipher JavaScript:
 The decipher function is stored in a JavaScript file.
 
 **Needs:** Youtube video HTML string  
