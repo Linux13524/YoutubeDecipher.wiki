@@ -1,4 +1,4 @@
-There are several steps needed to obtain a list of primitive functions (see: Subfunction Types) to be called on the ciphered signature to decipher it:
+There are several steps needed to obtain a list of primitive functions (see: [Subfunction Types](https://github.com/Linux13524/Youtube-Decipher/wiki/Subfunction-Types)) to be called on the ciphered signature to decipher it:
 1. [Load Decipher JavaScript](https://github.com/Linux13524/Youtube-Decipher/wiki/1.-Load-Decipher-JavaScript)
 2. [Load Decipher Function Name](https://github.com/Linux13524/Youtube-Decipher/wiki/2.-Load-Decipher-Function-Name)
 3. [Load Decipher Function Definition](https://github.com/Linux13524/Youtube-Decipher/wiki/3.-Load-Decipher-Function-Definition)
