@@ -35,5 +35,7 @@ signature[argument%signature.length]=c;
 ```
 **c++**: 
 ```cpp
-signature->erase(0, argument)
+char c = signature[0];
+signature[0] = signature[argument % signature->length()];
+signature[argument] = c;
 ```
